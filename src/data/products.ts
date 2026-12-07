@@ -1,3 +1,10 @@
+import heroModernHomeware from '../assets/images/hero_modern_homeware_1796666170422.jpg';
+import roseraDiffuserSpray from '../assets/images/rosera_glass_diffuser_spray_1796666170448.jpg';
+import liquidDetergentCare from '../assets/images/liquid_detergent_care_bottles_1796666171256.jpg';
+import kitchenCookware from '../assets/images/kitchen_homeware_cookware_1796666170937.jpg';
+import luxuryFurnishings from '../assets/images/luxury_cotton_furnishings_1796666170573.jpg';
+import modernAppliances from '../assets/images/modern_kitchen_appliances_1796666170438.jpg';
+
 export type ProductCategory =
   | 'معطرات وفواحات'
   | 'منظفات وعناية'
@@ -69,7 +76,7 @@ export const CATEGORIES: Array<'الكل' | ProductCategory> = [
   'أجهزة كهربائية',
 ];
 
-export const HERO_IMAGE = '/src/assets/images/hero_modern_homeware_1796666170422.jpg';
+export const HERO_IMAGE = heroModernHomeware;
 
 export const DEPARTMENT_SHOWCASE: Array<{
   id: ProductCategory;
@@ -82,21 +89,21 @@ export const DEPARTMENT_SHOWCASE: Array<{
     id: 'أدوات منزلية',
     title: 'الأدوات المنزلية والمطبخ',
     subtitle: 'أطقم طهي جرانيت، أدوات تقديم خزفية، وتنظيم المطبخ العصري بجودة عالية.',
-    imageSrc: '/src/assets/images/kitchen_homeware_cookware_1796666170937.jpg',
+    imageSrc: kitchenCookware,
     itemCountLabel: 'تشكيلة المطبخ والمنزل',
   },
   {
     id: 'مفروشات',
     title: 'المفروشات والوبريات',
     subtitle: 'مفارش سرير قطن مصري ناعم، ألحفة فايبر، ومناشف بتصاميم هادئة وعملية.',
-    imageSrc: '/src/assets/images/luxury_cotton_furnishings_1796666170573.jpg',
+    imageSrc: luxuryFurnishings,
     itemCountLabel: 'قطن مصري 100%',
   },
   {
     id: 'أجهزة كهربائية',
     title: 'الأجهزة الكهربائية المنزلية',
     subtitle: 'غلايات ستانلس ستيل، خلاطات، وأجهزة تحضير يومية بضمان واستخدام موثوق.',
-    imageSrc: '/src/assets/images/modern_kitchen_appliances_1796666170438.jpg',
+    imageSrc: modernAppliances,
     itemCountLabel: 'ضمان حقيقي وصيانة',
   },
 ];
@@ -149,7 +156,7 @@ export const PRODUCTS: Product[] = [
     size: '500 مل · بخاخ مفروشات',
     price: 120,
     visual: 'photo-diffuser',
-    imageSrc: '/src/assets/images/rosera_glass_diffuser_spray_1796666170448.jpg',
+    imageSrc: roseraDiffuserSpray,
     description:
       'معطر مفروشات روزيرا الأصلي 500 مل بتركيز عطري ثابت يدوم طويلاً على الستائر، الأنتريه، والمفروشات دون ترك بقع.',
     highlights: ['ثبات عطري يدوم طويلاً', 'آمن على الأقمشة والمفروشات', 'بخاخ رذاذ ناعم لتوزيع متساوٍ'],
@@ -163,7 +170,7 @@ export const PRODUCTS: Product[] = [
     size: '1 لتر · منعم أقمشة',
     price: 60,
     visual: 'photo-detergent',
-    imageSrc: '/src/assets/images/liquid_detergent_care_bottles_1796666171256.jpg',
+    imageSrc: liquidDetergentCare,
     description:
       'منعم ومعطر ملابس فريدة سعة 1 لتر يمنح الملابس والمفروشات ملمساً ناعماً ويسهل عملية الكي مع رائحة منعشة.',
     highlights: ['ينعم الأنسجة ويقلل التجاعيد', 'يحافظ على ثبات الألوان', 'رائحة لطيفة تدوم بعد الغسيل'],
@@ -268,7 +275,7 @@ export const PRODUCTS: Product[] = [
     size: '10 قطع · غير قابل للالتصاق',
     price: 2450,
     visual: 'photo-cookware',
-    imageSrc: '/src/assets/images/kitchen_homeware_cookware_1796666170937.jpg',
+    imageSrc: kitchenCookware,
     description:
       'طقم حلل جرانيت متكامل بمقاسات متنوعة ومقابض عازلة للحرارة وأغطية زجاجية بايركس، مناسب للطهي الصحي وسهل التنظيف.',
     highlights: ['توزيع حراري متساوٍ', 'طبقة جرانيت مقاومة للخدش', 'أغطية زجاجية محكمة'],
@@ -282,7 +289,7 @@ export const PRODUCTS: Product[] = [
     size: 'مقاس كبير · 6 قطع',
     price: 890,
     visual: 'photo-furnishings',
-    imageSrc: '/src/assets/images/luxury_cotton_furnishings_1796666170573.jpg',
+    imageSrc: luxuryFurnishings,
     description:
       'طقم مفروشات سرير من القطن المصري الصافي بملمس ناعم وتهوية ممتازة، يشمل ملاءة وأكياس مخدات وخداديات بتفصيل متين.',
     highlights: ['قطن مصري 100% ناعم على البشرة', 'ألوان ثابتة مع الغسيل المتكرر', 'خياطة دقيقة وتغليف هدايا'],
@@ -296,7 +303,7 @@ export const PRODUCTS: Product[] = [
     size: '1.7 لتر · 2000 وات',
     price: 650,
     visual: 'photo-appliances',
-    imageSrc: '/src/assets/images/modern_kitchen_appliances_1796666170438.jpg',
+    imageSrc: modernAppliances,
     description:
       'غلاية كهربائية بهيكل ستانلس ستيل مقاوم للصدأ وقاعدة دوارة 360 درجة مع خاصية الفصل التلقائي عند الغليان.',
     highlights: ['فصل تلقائي للأمان عند الغليان', 'هيكل ستانلس ستيل صحي', 'تسخين سريع بقدرة 2000 وات'],
@@ -310,7 +317,7 @@ export const PRODUCTS: Product[] = [
     size: '1.5 لتر · 600 وات',
     price: 1350,
     visual: 'photo-appliances',
-    imageSrc: '/src/assets/images/modern_kitchen_appliances_1796666170438.jpg',
+    imageSrc: modernAppliances,
     description:
       'خلاط مطبخ عملي بدورق زجاجي سميك سعة 1.5 لتر وشفرات ستانلس حادة لجرش الثلج والعصائر والمكونات اليومية بكفاءة.',
     highlights: ['دورق زجاجي مقاوم للروائح', 'سرعات متعددة + نبض', 'قاعدة ثابتة مضادة للانزلاق'],
